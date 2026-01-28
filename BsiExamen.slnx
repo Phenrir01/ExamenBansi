@@ -1,0 +1,15 @@
+<Solution>
+  <Folder Name="/Backend/">
+    <Project Path="WsAPIExamen.Application/WsAPIExamen.Application.csproj" />
+    <Project Path="WSApiExamen.Domain/WSApiExamen.Domain.csproj" />
+    <Project Path="WsAPIExamen.Infrastructure/WsAPIExamen.Infrastructure.csproj" />
+    <Project Path="WsAPIExamen/WsAPIExamen.csproj" />
+  </Folder>
+  <Folder Name="/Frontend/">
+    <Project Path="BsiExamen.App/BsiExamen.App.csproj" />
+    <Project Path="clsExamen/clsExamen.csproj" />
+  </Folder>
+  <Folder Name="/Solution Items/">
+    <File Path=".editorconfig" />
+  </Folder>
+</Solution>

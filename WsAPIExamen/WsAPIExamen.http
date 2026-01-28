@@ -1,0 +1,6 @@
+@WsAPIExamen_HostAddress = http://localhost:5109
+
+GET {{WsAPIExamen_HostAddress}}/api/v1/examen/1
+Accept: application/json
+
+###
